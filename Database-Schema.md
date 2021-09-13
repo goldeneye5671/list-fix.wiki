@@ -1,1 +1,1 @@
-In progress
+![Database Diagram visual](https://github.com/goldeneye5671/list-fix/blob/main/DBDIAGRAM.png)In progress
