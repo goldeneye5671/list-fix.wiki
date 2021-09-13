@@ -53,3 +53,12 @@
 ```GET /api/songs/:songID/comments```
 * Gets all comments for a song
 
+```POST /api/comments```
+* Creates a new comment
+
+```PUT /api/comments/:commentId```
+* updates a comment with the given id
+
+```DELETE /api/comments/:commentId```
+* updates a comment with the given id
+
