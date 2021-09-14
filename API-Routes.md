@@ -25,6 +25,15 @@
 ```PUT /api/users```
 * updates a user's info
 
+```GET /api/users/:userId```
+* gets all of a user's info
+
+```GET /api/users/:userId/songs```
+* gets all of a user's songs
+
+```GET /api/users/:userId/albums```
+* gets all of a user's albums
+
 # Playlists
 
 ```GET /api/playlists```
