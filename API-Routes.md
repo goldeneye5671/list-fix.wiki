@@ -8,7 +8,7 @@
 ```GET /api/songs/:songID```
 * get song by id
 
-```PUT /api/songs/:songID```
+```PUT /api/songs/```
 * change song info
 
 ```DELETE /api/songs/:songID```
@@ -30,29 +30,6 @@
 
 ```GET /api/users/:userId/songs```
 * gets all of a user's songs
-
-```GET /api/users/:userId/albums```
-* gets all of a user's albums
-
-# Playlists
-
-```GET /api/playlists```
-* gets all playlists in db
-
-```POST /api/playlists```
-* Creates a new playlist
-
-```GET /api/playlist/:playlistID```
-* Get a playlist by id
-
-```PUT /api/playlist/:playlistID```
-* update a playlist info
-
-```DELETE /api/playlist/:playlistID/song/:songID```
-* delete a song in a playlist
-
-```DELETE /api/playlist/:playlistID```
-* delete an entire playlist
 
 # Comments
 
